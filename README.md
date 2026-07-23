@@ -1,8 +1,6 @@
 # DSA-ZERO2HERO
 
-A progressive collection of Data Structures & Algorithms implementations in C++, moving from programming fundamentals to advanced concepts — culminating  full applied system (multi-module emergency dispatch simulator) that combine multiple structures into working software.
-
-## What's in here
+A progressive collection of Data Structures & Algorithms implementations in C++, moving from programming fundamentals to advanced concepts, culminating in a full-scale emergency dispatch simulator that combines multiple data structures into a working software system.
 
 ### Core Data Structures
 - **Arrays** (`MyArray.h`) — custom dynamic/multi-dimensional array built from scratch, no `std::vector`
