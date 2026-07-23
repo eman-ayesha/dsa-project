@@ -1,6 +1,6 @@
 # DSA-ZERO2HERO
 
-A progressive collection of Data Structures & Algorithms implementations in C++, moving from programming fundamentals to advanced concepts — culminating in two full applied systems (a custom Git clone and a multi-module emergency dispatch simulator) that combine multiple structures into working software.
+A progressive collection of Data Structures & Algorithms implementations in C++, moving from programming fundamentals to advanced concepts — culminating  full applied system (multi-module emergency dispatch simulator) that combine multiple structures into working software.
 
 ## What's in here
 
