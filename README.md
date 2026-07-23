@@ -24,4 +24,4 @@ A progressive collection of Data Structures & Algorithms implementations in C++,
 | Module-6 | Database — JSON-backed persistence (`json.hpp`) |
 | Module-7 | Emergency response protocol — ties the modules together into the end-to-end dispatch flow |
 
-This is the strongest single piece in the repo for showing DSA applied to a real problem: it uses a custom array, a queue, a stack, and a weighted graph with Dijkstra all in one coherent system, rather than as isolated exercises.
+This capstone project demonstrates how multiple data structures work together in a real-world application. Rather than showcasing isolated implementations, it integrates a custom array, queue, stack, weighted graph, and Dijkstra's shortest path algorithm into a complete emergency dispatch workflow.
