@@ -12,14 +12,7 @@ A progressive collection of Data Structures & Algorithms implementations in C++,
 - **Sorting** (`Sorting/sorting.cpp`) — a set of classic sorting algorithms implemented and compared
 - **Patterns** (`Pattern/`) — console pattern-printing exercises (loops/nested-loop practice)
 
-### Applied Systems
-
-**Git Clone** (`Git Clone/`) — a miniature version control system built from the ground up:
-- SHA-256 file hashing (via `picosha2.h`) to detect changes
-- Blob storage for file contents (`.minigit/blobs/`)
-- Commit chaining — each commit links to its parent, forming a real commit history
-- Directory scanning (tree traversal) to detect tracked/untracked/modified files
-- Demonstrates: hashing, linked lists, tree traversal, and a real append-only commit graph
+### Applied System
 
 **Emergency Response / Dispatch System** (`Project/`) — a 7-module simulation of a 911-style dispatch platform:
 
