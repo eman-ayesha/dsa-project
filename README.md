@@ -34,18 +34,3 @@ A progressive collection of Data Structures & Algorithms implementations in C++,
 | Module-7 | Emergency response protocol — ties the modules together into the end-to-end dispatch flow |
 
 This is the strongest single piece in the repo for showing DSA applied to a real problem: it uses a custom array, a queue, a stack, and a weighted graph with Dijkstra all in one coherent system, rather than as isolated exercises.
-
-## Why this structure
-
-The repo is organized as a learning progression — each top-level folder is a self-contained topic you can build and run independently — before the two "capstone" folders (`Git Clone/` and `Project/`) show those same structures composed together into real applications.
-
-## Building
-
-Each topic folder has its own `main.cpp` and can be compiled independently, e.g.:
-```bash
-g++ -std=c++17 "Linked List/main.cpp" "Linked List/ll.cpp" -o ll_demo
-```
-`Project/` and `Git Clone/` each include a `Makefile` for their multi-file builds:
-bash
-cd Project && make
-cd "Git Clone" && make
